@@ -1,0 +1,159 @@
+@media (max-width: 768px) {
+  .container {
+    height: auto;
+  }
+}
+.h2{
+ position: absolute;
+  padding: 10px 20px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #00bfa5, #1de9b6);
+  color: #00332e;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: bold;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  cursor: default;
+}
+
+
+.h2 {
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  width: 200px;
+  text-align: center;
+}
+.proxima4 {
+  position: absolute;
+  top: 16px;
+  left: 890px;           
+  display: flex;        
+  align-items: center;   
+  gap: 5px; 
+}
+.proxima4 a {
+  text-decoration: none;       
+  color: #00332e;             
+  padding: 10px 25px;          
+  border-radius: 10px;        
+  background: linear-gradient(135deg, #00bfa5, #1de9b6); 
+  font-family: 'Montserrat', sans-serif;
+  font-weight: bold;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+  margin: 0 5px;
+  text-align: center;
+}
+
+.proxima4 a:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  color: #fff; 
+
+}
+body, html{
+background-color: aquamarine;
+height: 100%;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+  background: linear-gradient(rgba(0, 77, 64, 0.6), rgba(0, 0, 0, 0.6));
+  color: #fff;
+  position: relative; 
+overflow-x: hidden;
+  background: linear-gradient(rgba(0, 77, 64, 0.6), rgba(0, 0, 0, 0.6)),
+              url('praiadois.mp4') no-repeat center center/cover;
+  color: #fff;
+  position: relative;
+}
+#background-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+.meiocorteum {
+  position: absolute;
+  border: 1px solid rgba(255, 255, 255, 0.2); 
+  padding: 15px;
+  border-radius: 15px;
+ left: 715px;
+ top: 230px;
+ max-width: 250px;
+  margin: 0 auto;
+  width: 250px;
+}
+.linha-vertical {
+  width: 4px;          
+  height: 500px;       
+  background-color: black; 
+  margin-left: 695px;
+  margin-top: 200px;
+
+}
+.meiocortedois {
+  position: absolute;
+  border: 1px solid rgba(255, 255, 255, 0.2); 
+  padding: 15px;
+  border-radius: 15px;
+ left: 430px;
+ top: 230px;
+ max-width: 250px;
+  margin: 0 auto;
+  width: 250px;
+}
+.video {
+  position: absolute;
+  border-radius: 10px;
+border-radius: 20px;  
+
+}
+
+
+video.conv {
+  left: 20px;
+  bottom: 20px;
+  width: 400px;
+  height: 578px;
+}
+
+
+video.cama {
+  right: 20px;
+  bottom: 20px;
+  width: 390px; 
+  height: 300;
+  
+
+}
+.caixa:hover {
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+  background: rgba(255, 255, 255, 0.2);
+  border-color: #1de9b6;
+  cursor: pointer;
+}
+.caixa {
+  position: absolute;
+  max-width: 350px;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: left;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  transition: all 0.4s ease;
+  cursor: default;
+}
+.lugarest {
+  position: absolute;
+  top: 90px; 
+  left: 560px;
+  width: 255px;
+  text-align: center;
+  white-space: nowrap;}
